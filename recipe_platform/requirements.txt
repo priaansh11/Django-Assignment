@@ -1,0 +1,24 @@
+# Core Django
+Django>=4.2
+djangorestframework>=3.14.0
+
+# Token authentication
+# (included with DRF, no extra install needed)
+
+# Celery & Redis broker
+celery>=5.3.0
+redis>=4.6.0
+django-celery-beat>=2.5.0
+
+# Image processing (for async compression task)
+Pillow>=10.0.0
+
+# AWS S3 (weekly user data export)
+boto3>=1.28.0
+django-storages>=1.14.0
+
+# Environment variable management
+python-decouple>=3.8
+
+# CORS headers
+django-cors-headers>=4.0.0
